@@ -2,6 +2,9 @@ Note:
 Rhapis is in development and may have visual glitches/inconsistencies.
 
 
+
+
+
 **To use Rhapis on local computers:
 **
 Download the .ttf file, and then install. 
