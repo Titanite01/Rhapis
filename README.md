@@ -1,6 +1,6 @@
-Note:
+_Note:
 Rhapis is in development and may have visual glitches/inconsistencies.
-
+_
 
 
 
