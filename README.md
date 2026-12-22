@@ -1,12 +1,11 @@
-_Note:
+Note:
 Rhapis is in development and may have visual glitches/inconsistencies.
-_
+___
 
 
 
+To use Rhapis on local computers:
 
-**To use Rhapis on local computers:
-**
 Download the .ttf file, and then install. 
 Alternatively, for adobe creative suite open 'Creative cloud', select fonts and install 'Rhapis Wireframe(version.x.x.x).ttf'
 
